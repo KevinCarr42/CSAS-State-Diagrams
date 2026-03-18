@@ -23,7 +23,7 @@ stateDiagram-v2
     }
     
     ScreenedIn --> ReferToProcess: process(es) created
-    ReferToProcess --> Fulfilled: all non-withdrawn\nprocesses completed
+    ReferToProcess --> Fulfilled: all non-withdrawn<br>processes completed
     
     state "Draft" as Draft
     state "Under Approval" as UnderApproval
@@ -163,7 +163,7 @@ stateDiagram-v2
 
     UnderReview --> Approved : all reviewers complete
 
-    Approved --> AwaitingTranslation : posting requested\n& not yet translated
+    Approved --> AwaitingTranslation : posting requested<br>& not yet translated
 
     AwaitingTranslation --> TranslatedAwaitingPosting : translation complete
 
@@ -223,8 +223,8 @@ stateDiagram-v2
     [*] --> Unconfirmed
 
     Unconfirmed --> Confirmed : confirm this document
-    Confirmed --> ApprovedByChair : chair has approved\n(should be the first approval)
-    ApprovedByChair --> ApprovedByMgmt : director approves\n(should be the final approval)
+    Confirmed --> ApprovedByChair : chair has approved<br>(should be the first approval)
+    ApprovedByChair --> ApprovedByMgmt : director approves<br>(should be the final approval)
     ApprovedByMgmt --> SubmittedToWebPub : sent to Web & Pub Team
     SubmittedToWebPub --> SubmittedToTranslation : sent to translation
     SubmittedToTranslation --> TranslationComplete : translation returned / reviewed
@@ -297,7 +297,7 @@ stateDiagram-v2
     ApprovedByDirector --> SubmittedToCSAS : submitted to CSAS office
 
     ProofApproved --> Posted : Web & Pub team post document to website
-    Posted --> PostedUpdated : posting date updated\n(if necessary)
+    Posted --> PostedUpdated : posting date updated<br>(if necessary)
 
     state "Unconfirmed" as Unconfirmed
     state "Posted" as Posted
