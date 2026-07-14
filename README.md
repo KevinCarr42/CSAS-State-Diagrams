@@ -167,7 +167,7 @@ stateDiagram-v2
 
     AwaitingTranslation --> TranslatedAwaitingPosting : translation complete
 
-    TranslatedAwaitingPosting --> Posted : Web & Pub team post ToR to website
+    TranslatedAwaitingPosting --> Posted : Science Publications post ToR to website
 
     state "Draft" as Draft
     state "Under Review" as UnderReview
@@ -193,7 +193,7 @@ stateDiagram-v2
     [*] --> NotPosted : meeting created
 
     NotPosted --> PostingRequested : posting requested
-    PostingRequested --> Posted : Web & Pub team post meeting to website
+    PostingRequested --> Posted : Science Publications post meeting to website
     Posted --> SoMPSubmitted : SoMP submitted after meeting is completed
 
     state "Not Posted" as NotPosted
@@ -225,17 +225,17 @@ stateDiagram-v2
     Unconfirmed --> Confirmed : confirm this document
     Confirmed --> ApprovedByChair : chair has approved<br>(should be the first approval)
     ApprovedByChair --> ApprovedByMgmt : director approves<br>(should be the final approval)
-    ApprovedByMgmt --> SubmittedToWebPub : sent to Web & Pub Team
+    ApprovedByMgmt --> SubmittedToWebPub : sent to Science Publications
     SubmittedToWebPub --> SubmittedToTranslation : sent to translation
     SubmittedToTranslation --> TranslationComplete : translation returned / reviewed
     TranslationComplete --> SubmittedForPub : submitted for publication
-    SubmittedForPub --> Posted : Web & Pub team post document to website
+    SubmittedForPub --> Posted : Science Publications post document to website
 
     state "Unconfirmed" as Unconfirmed
     state "Confirmed" as Confirmed
     state "Approved by Chair" as ApprovedByChair
     state "Approved by Science Management" as ApprovedByMgmt
-    state "Submitted to Web & Pub for Translation" as SubmittedToWebPub
+    state "Submitted to Science Publications for Translation" as SubmittedToWebPub
     state "Submitted to Translation" as SubmittedToTranslation
     state "Translation Complete" as TranslationComplete
     state "Submitted for Publication" as SubmittedForPub
@@ -250,7 +250,7 @@ stateDiagram-v2
     end note
 ```
 
-## Document (Web & Pub Status)
+## Document (Science Publications Status)
 
 ```mermaid
 stateDiagram-v2
@@ -296,7 +296,7 @@ stateDiagram-v2
 
     ApprovedByDirector --> SubmittedToCSAS : submitted to CSAS office
 
-    ProofApproved --> Posted : Web & Pub team post document to website
+    ProofApproved --> Posted : Science Publications post document to website
     Posted --> PostedUpdated : posting date updated<br>(if necessary)
 
     state "Unconfirmed" as Unconfirmed
